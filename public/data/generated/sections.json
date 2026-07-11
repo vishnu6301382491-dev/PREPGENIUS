@@ -1,0 +1,5004 @@
+{
+  "sections": [
+    {
+      "id": "S-0001",
+      "category": "Coding",
+      "title": "Strings - Module 1",
+      "description": "Auto-generated module for Strings",
+      "topics": [
+        "Strings"
+      ],
+      "createdAt": "2026-07-11T05:16:59.953Z"
+    },
+    {
+      "id": "S-0002",
+      "category": "Company",
+      "title": "Amazon - Module 2",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0003",
+      "category": "CS",
+      "title": "Operating Systems - Module 3",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0004",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 4",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0005",
+      "category": "Coding",
+      "title": "Trees - Module 5",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0006",
+      "category": "Company",
+      "title": "TCS - Module 6",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0007",
+      "category": "CS",
+      "title": "DBMS - Module 7",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0008",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 8",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0009",
+      "category": "Coding",
+      "title": "Backtracking - Module 9",
+      "description": "Auto-generated module for Backtracking",
+      "topics": [
+        "Backtracking"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0010",
+      "category": "Company",
+      "title": "Microsoft - Module 10",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0011",
+      "category": "CS",
+      "title": "DBMS - Module 11",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0012",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 12",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0013",
+      "category": "Coding",
+      "title": "Bit Manipulation - Module 13",
+      "description": "Auto-generated module for Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0014",
+      "category": "Company",
+      "title": "TCS - Module 14",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0015",
+      "category": "CS",
+      "title": "OOP - Module 15",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0016",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 16",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0017",
+      "category": "Coding",
+      "title": "Linked Lists - Module 17",
+      "description": "Auto-generated module for Linked Lists",
+      "topics": [
+        "Linked Lists"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0018",
+      "category": "Company",
+      "title": "Capgemini - Module 18",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0019",
+      "category": "CS",
+      "title": "Computer Networks - Module 19",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0020",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 20",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0021",
+      "category": "Coding",
+      "title": "Trees - Module 21",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0022",
+      "category": "Company",
+      "title": "Accenture - Module 22",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0023",
+      "category": "CS",
+      "title": "DBMS - Module 23",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0024",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 24",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0025",
+      "category": "Coding",
+      "title": "Bit Manipulation - Module 25",
+      "description": "Auto-generated module for Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0026",
+      "category": "Company",
+      "title": "TCS - Module 26",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0027",
+      "category": "CS",
+      "title": "Computer Networks - Module 27",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0028",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 28",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0029",
+      "category": "Coding",
+      "title": "Trees - Module 29",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0030",
+      "category": "Company",
+      "title": "Accenture - Module 30",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.970Z"
+    },
+    {
+      "id": "S-0031",
+      "category": "CS",
+      "title": "DBMS - Module 31",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0032",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 32",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0033",
+      "category": "Coding",
+      "title": "Arrays - Module 33",
+      "description": "Auto-generated module for Arrays",
+      "topics": [
+        "Arrays"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0034",
+      "category": "Company",
+      "title": "Accenture - Module 34",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0035",
+      "category": "CS",
+      "title": "Software Engineering - Module 35",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0036",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 36",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0037",
+      "category": "Coding",
+      "title": "Queues - Module 37",
+      "description": "Auto-generated module for Queues",
+      "topics": [
+        "Queues"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0038",
+      "category": "Company",
+      "title": "Cognizant - Module 38",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0039",
+      "category": "CS",
+      "title": "OOP - Module 39",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0040",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 40",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0041",
+      "category": "Coding",
+      "title": "Arrays - Module 41",
+      "description": "Auto-generated module for Arrays",
+      "topics": [
+        "Arrays"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0042",
+      "category": "Company",
+      "title": "Cognizant - Module 42",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0043",
+      "category": "CS",
+      "title": "Operating Systems - Module 43",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0044",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 44",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0045",
+      "category": "Coding",
+      "title": "Graphs - Module 45",
+      "description": "Auto-generated module for Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0046",
+      "category": "Company",
+      "title": "Google - Module 46",
+      "description": "Auto-generated module for Google",
+      "topics": [
+        "Google"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0047",
+      "category": "CS",
+      "title": "Operating Systems - Module 47",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0048",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 48",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0049",
+      "category": "Coding",
+      "title": "Linked Lists - Module 49",
+      "description": "Auto-generated module for Linked Lists",
+      "topics": [
+        "Linked Lists"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0050",
+      "category": "Company",
+      "title": "Capgemini - Module 50",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0051",
+      "category": "CS",
+      "title": "Java Fundamentals - Module 51",
+      "description": "Auto-generated module for Java Fundamentals",
+      "topics": [
+        "Java Fundamentals"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0052",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 52",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0053",
+      "category": "Coding",
+      "title": "Queues - Module 53",
+      "description": "Auto-generated module for Queues",
+      "topics": [
+        "Queues"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0054",
+      "category": "Company",
+      "title": "Cognizant - Module 54",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0055",
+      "category": "CS",
+      "title": "OOP - Module 55",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0056",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 56",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0057",
+      "category": "Coding",
+      "title": "Trees - Module 57",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0058",
+      "category": "Company",
+      "title": "Capgemini - Module 58",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0059",
+      "category": "CS",
+      "title": "Software Engineering - Module 59",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0060",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 60",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0061",
+      "category": "Coding",
+      "title": "BST - Module 61",
+      "description": "Auto-generated module for BST",
+      "topics": [
+        "BST"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0062",
+      "category": "Company",
+      "title": "Infosys - Module 62",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0063",
+      "category": "CS",
+      "title": "Computer Networks - Module 63",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0064",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 64",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0065",
+      "category": "Coding",
+      "title": "Graphs - Module 65",
+      "description": "Auto-generated module for Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0066",
+      "category": "Company",
+      "title": "Google - Module 66",
+      "description": "Auto-generated module for Google",
+      "topics": [
+        "Google"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0067",
+      "category": "CS",
+      "title": "Operating Systems - Module 67",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0068",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 68",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0069",
+      "category": "Coding",
+      "title": "Heaps - Module 69",
+      "description": "Auto-generated module for Heaps",
+      "topics": [
+        "Heaps"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0070",
+      "category": "Company",
+      "title": "Amazon - Module 70",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0071",
+      "category": "CS",
+      "title": "OOP - Module 71",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0072",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 72",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0073",
+      "category": "Coding",
+      "title": "Backtracking - Module 73",
+      "description": "Auto-generated module for Backtracking",
+      "topics": [
+        "Backtracking"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0074",
+      "category": "Company",
+      "title": "TCS - Module 74",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0075",
+      "category": "CS",
+      "title": "Computer Networks - Module 75",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0076",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 76",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0077",
+      "category": "Coding",
+      "title": "Dynamic Programming - Module 77",
+      "description": "Auto-generated module for Dynamic Programming",
+      "topics": [
+        "Dynamic Programming"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0078",
+      "category": "Company",
+      "title": "Cognizant - Module 78",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0079",
+      "category": "CS",
+      "title": "OOP - Module 79",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0080",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 80",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0081",
+      "category": "Coding",
+      "title": "Bit Manipulation - Module 81",
+      "description": "Auto-generated module for Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0082",
+      "category": "Company",
+      "title": "Infosys - Module 82",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0083",
+      "category": "CS",
+      "title": "System Design - Module 83",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0084",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 84",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0085",
+      "category": "Coding",
+      "title": "Stacks - Module 85",
+      "description": "Auto-generated module for Stacks",
+      "topics": [
+        "Stacks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0086",
+      "category": "Company",
+      "title": "Amazon - Module 86",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0087",
+      "category": "CS",
+      "title": "Operating Systems - Module 87",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0088",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 88",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0089",
+      "category": "Coding",
+      "title": "Stacks - Module 89",
+      "description": "Auto-generated module for Stacks",
+      "topics": [
+        "Stacks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0090",
+      "category": "Company",
+      "title": "Infosys - Module 90",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0091",
+      "category": "CS",
+      "title": "DBMS - Module 91",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0092",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 92",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0093",
+      "category": "Coding",
+      "title": "Searching - Module 93",
+      "description": "Auto-generated module for Searching",
+      "topics": [
+        "Searching"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0094",
+      "category": "Company",
+      "title": "Infosys - Module 94",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0095",
+      "category": "CS",
+      "title": "Computer Networks - Module 95",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0096",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 96",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0097",
+      "category": "Coding",
+      "title": "Greedy - Module 97",
+      "description": "Auto-generated module for Greedy",
+      "topics": [
+        "Greedy"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0098",
+      "category": "Company",
+      "title": "Google - Module 98",
+      "description": "Auto-generated module for Google",
+      "topics": [
+        "Google"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0099",
+      "category": "CS",
+      "title": "SQL - Module 99",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0100",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 100",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0101",
+      "category": "Coding",
+      "title": "SQL - Module 101",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0102",
+      "category": "Company",
+      "title": "Google - Module 102",
+      "description": "Auto-generated module for Google",
+      "topics": [
+        "Google"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0103",
+      "category": "CS",
+      "title": "System Design - Module 103",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0104",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 104",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0105",
+      "category": "Coding",
+      "title": "Trees - Module 105",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0106",
+      "category": "Company",
+      "title": "Microsoft - Module 106",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0107",
+      "category": "CS",
+      "title": "DBMS - Module 107",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0108",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 108",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0109",
+      "category": "Coding",
+      "title": "Recursion - Module 109",
+      "description": "Auto-generated module for Recursion",
+      "topics": [
+        "Recursion"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0110",
+      "category": "Company",
+      "title": "Adobe - Module 110",
+      "description": "Auto-generated module for Adobe",
+      "topics": [
+        "Adobe"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0111",
+      "category": "CS",
+      "title": "Java Fundamentals - Module 111",
+      "description": "Auto-generated module for Java Fundamentals",
+      "topics": [
+        "Java Fundamentals"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0112",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 112",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0113",
+      "category": "Coding",
+      "title": "Heaps - Module 113",
+      "description": "Auto-generated module for Heaps",
+      "topics": [
+        "Heaps"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0114",
+      "category": "Company",
+      "title": "Adobe - Module 114",
+      "description": "Auto-generated module for Adobe",
+      "topics": [
+        "Adobe"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0115",
+      "category": "CS",
+      "title": "SQL - Module 115",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0116",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 116",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0117",
+      "category": "Coding",
+      "title": "Stacks - Module 117",
+      "description": "Auto-generated module for Stacks",
+      "topics": [
+        "Stacks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0118",
+      "category": "Company",
+      "title": "Amazon - Module 118",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0119",
+      "category": "CS",
+      "title": "SQL - Module 119",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0120",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 120",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0121",
+      "category": "Coding",
+      "title": "SQL - Module 121",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0122",
+      "category": "Company",
+      "title": "Accenture - Module 122",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0123",
+      "category": "CS",
+      "title": "System Design - Module 123",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0124",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 124",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0125",
+      "category": "Coding",
+      "title": "Backtracking - Module 125",
+      "description": "Auto-generated module for Backtracking",
+      "topics": [
+        "Backtracking"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0126",
+      "category": "Company",
+      "title": "Amazon - Module 126",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0127",
+      "category": "CS",
+      "title": "Software Engineering - Module 127",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0128",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 128",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0129",
+      "category": "Coding",
+      "title": "Greedy - Module 129",
+      "description": "Auto-generated module for Greedy",
+      "topics": [
+        "Greedy"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0130",
+      "category": "Company",
+      "title": "Google - Module 130",
+      "description": "Auto-generated module for Google",
+      "topics": [
+        "Google"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0131",
+      "category": "CS",
+      "title": "Operating Systems - Module 131",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0132",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 132",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0133",
+      "category": "Coding",
+      "title": "Dynamic Programming - Module 133",
+      "description": "Auto-generated module for Dynamic Programming",
+      "topics": [
+        "Dynamic Programming"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0134",
+      "category": "Company",
+      "title": "Cognizant - Module 134",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0135",
+      "category": "CS",
+      "title": "Java Fundamentals - Module 135",
+      "description": "Auto-generated module for Java Fundamentals",
+      "topics": [
+        "Java Fundamentals"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0136",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 136",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0137",
+      "category": "Coding",
+      "title": "SQL - Module 137",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0138",
+      "category": "Company",
+      "title": "Adobe - Module 138",
+      "description": "Auto-generated module for Adobe",
+      "topics": [
+        "Adobe"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0139",
+      "category": "CS",
+      "title": "Java Fundamentals - Module 139",
+      "description": "Auto-generated module for Java Fundamentals",
+      "topics": [
+        "Java Fundamentals"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0140",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 140",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0141",
+      "category": "Coding",
+      "title": "Bit Manipulation - Module 141",
+      "description": "Auto-generated module for Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0142",
+      "category": "Company",
+      "title": "Accenture - Module 142",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0143",
+      "category": "CS",
+      "title": "Software Engineering - Module 143",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0144",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 144",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0145",
+      "category": "Coding",
+      "title": "Searching - Module 145",
+      "description": "Auto-generated module for Searching",
+      "topics": [
+        "Searching"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0146",
+      "category": "Company",
+      "title": "Google - Module 146",
+      "description": "Auto-generated module for Google",
+      "topics": [
+        "Google"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0147",
+      "category": "CS",
+      "title": "Computer Networks - Module 147",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0148",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 148",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0149",
+      "category": "Coding",
+      "title": "Graphs - Module 149",
+      "description": "Auto-generated module for Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0150",
+      "category": "Company",
+      "title": "Wipro - Module 150",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0151",
+      "category": "CS",
+      "title": "SQL - Module 151",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0152",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 152",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0153",
+      "category": "Coding",
+      "title": "Queues - Module 153",
+      "description": "Auto-generated module for Queues",
+      "topics": [
+        "Queues"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0154",
+      "category": "Company",
+      "title": "Amazon - Module 154",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0155",
+      "category": "CS",
+      "title": "Computer Networks - Module 155",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0156",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 156",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0157",
+      "category": "Coding",
+      "title": "SQL - Module 157",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0158",
+      "category": "Company",
+      "title": "Microsoft - Module 158",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0159",
+      "category": "CS",
+      "title": "Software Engineering - Module 159",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0160",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 160",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0161",
+      "category": "Coding",
+      "title": "Dynamic Programming - Module 161",
+      "description": "Auto-generated module for Dynamic Programming",
+      "topics": [
+        "Dynamic Programming"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0162",
+      "category": "Company",
+      "title": "Microsoft - Module 162",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0163",
+      "category": "CS",
+      "title": "OOP - Module 163",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0164",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 164",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0165",
+      "category": "Coding",
+      "title": "Tries - Module 165",
+      "description": "Auto-generated module for Tries",
+      "topics": [
+        "Tries"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0166",
+      "category": "Company",
+      "title": "Capgemini - Module 166",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0167",
+      "category": "CS",
+      "title": "Software Engineering - Module 167",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0168",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 168",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0169",
+      "category": "Coding",
+      "title": "Bit Manipulation - Module 169",
+      "description": "Auto-generated module for Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0170",
+      "category": "Company",
+      "title": "Cognizant - Module 170",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0171",
+      "category": "CS",
+      "title": "Operating Systems - Module 171",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0172",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 172",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0173",
+      "category": "Coding",
+      "title": "Greedy - Module 173",
+      "description": "Auto-generated module for Greedy",
+      "topics": [
+        "Greedy"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0174",
+      "category": "Company",
+      "title": "TCS - Module 174",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0175",
+      "category": "CS",
+      "title": "Operating Systems - Module 175",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0176",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 176",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0177",
+      "category": "Coding",
+      "title": "Trees - Module 177",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0178",
+      "category": "Company",
+      "title": "Capgemini - Module 178",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0179",
+      "category": "CS",
+      "title": "Java Fundamentals - Module 179",
+      "description": "Auto-generated module for Java Fundamentals",
+      "topics": [
+        "Java Fundamentals"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0180",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 180",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0181",
+      "category": "Coding",
+      "title": "Bit Manipulation - Module 181",
+      "description": "Auto-generated module for Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0182",
+      "category": "Company",
+      "title": "Amazon - Module 182",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0183",
+      "category": "CS",
+      "title": "OOP - Module 183",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0184",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 184",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0185",
+      "category": "Coding",
+      "title": "Backtracking - Module 185",
+      "description": "Auto-generated module for Backtracking",
+      "topics": [
+        "Backtracking"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0186",
+      "category": "Company",
+      "title": "Microsoft - Module 186",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0187",
+      "category": "CS",
+      "title": "Software Engineering - Module 187",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0188",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 188",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0189",
+      "category": "Coding",
+      "title": "Recursion - Module 189",
+      "description": "Auto-generated module for Recursion",
+      "topics": [
+        "Recursion"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0190",
+      "category": "Company",
+      "title": "Accenture - Module 190",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0191",
+      "category": "CS",
+      "title": "DBMS - Module 191",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0192",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 192",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0193",
+      "category": "Coding",
+      "title": "Backtracking - Module 193",
+      "description": "Auto-generated module for Backtracking",
+      "topics": [
+        "Backtracking"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0194",
+      "category": "Company",
+      "title": "Infosys - Module 194",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0195",
+      "category": "CS",
+      "title": "OOP - Module 195",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0196",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 196",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0197",
+      "category": "Coding",
+      "title": "Sorting - Module 197",
+      "description": "Auto-generated module for Sorting",
+      "topics": [
+        "Sorting"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0198",
+      "category": "Company",
+      "title": "Cognizant - Module 198",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0199",
+      "category": "CS",
+      "title": "Operating Systems - Module 199",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0200",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 200",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0201",
+      "category": "Coding",
+      "title": "Searching - Module 201",
+      "description": "Auto-generated module for Searching",
+      "topics": [
+        "Searching"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0202",
+      "category": "Company",
+      "title": "Infosys - Module 202",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0203",
+      "category": "CS",
+      "title": "System Design - Module 203",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0204",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 204",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0205",
+      "category": "Coding",
+      "title": "Arrays - Module 205",
+      "description": "Auto-generated module for Arrays",
+      "topics": [
+        "Arrays"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0206",
+      "category": "Company",
+      "title": "Accenture - Module 206",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0207",
+      "category": "CS",
+      "title": "Computer Networks - Module 207",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0208",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 208",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0209",
+      "category": "Coding",
+      "title": "Stacks - Module 209",
+      "description": "Auto-generated module for Stacks",
+      "topics": [
+        "Stacks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0210",
+      "category": "Company",
+      "title": "Wipro - Module 210",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0211",
+      "category": "CS",
+      "title": "Software Engineering - Module 211",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0212",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 212",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0213",
+      "category": "Coding",
+      "title": "Backtracking - Module 213",
+      "description": "Auto-generated module for Backtracking",
+      "topics": [
+        "Backtracking"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0214",
+      "category": "Company",
+      "title": "Wipro - Module 214",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0215",
+      "category": "CS",
+      "title": "Operating Systems - Module 215",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0216",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 216",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0217",
+      "category": "Coding",
+      "title": "Linked Lists - Module 217",
+      "description": "Auto-generated module for Linked Lists",
+      "topics": [
+        "Linked Lists"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0218",
+      "category": "Company",
+      "title": "Adobe - Module 218",
+      "description": "Auto-generated module for Adobe",
+      "topics": [
+        "Adobe"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0219",
+      "category": "CS",
+      "title": "SQL - Module 219",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0220",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 220",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0221",
+      "category": "Coding",
+      "title": "Trees - Module 221",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0222",
+      "category": "Company",
+      "title": "Microsoft - Module 222",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0223",
+      "category": "CS",
+      "title": "DBMS - Module 223",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0224",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 224",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0225",
+      "category": "Coding",
+      "title": "Hashing - Module 225",
+      "description": "Auto-generated module for Hashing",
+      "topics": [
+        "Hashing"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0226",
+      "category": "Company",
+      "title": "TCS - Module 226",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0227",
+      "category": "CS",
+      "title": "Software Engineering - Module 227",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0228",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 228",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0229",
+      "category": "Coding",
+      "title": "Stacks - Module 229",
+      "description": "Auto-generated module for Stacks",
+      "topics": [
+        "Stacks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0230",
+      "category": "Company",
+      "title": "Accenture - Module 230",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0231",
+      "category": "CS",
+      "title": "SQL - Module 231",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0232",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 232",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0233",
+      "category": "Coding",
+      "title": "Graphs - Module 233",
+      "description": "Auto-generated module for Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0234",
+      "category": "Company",
+      "title": "TCS - Module 234",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0235",
+      "category": "CS",
+      "title": "Software Engineering - Module 235",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0236",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 236",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0237",
+      "category": "Coding",
+      "title": "Heaps - Module 237",
+      "description": "Auto-generated module for Heaps",
+      "topics": [
+        "Heaps"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0238",
+      "category": "Company",
+      "title": "Wipro - Module 238",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0239",
+      "category": "CS",
+      "title": "Java Fundamentals - Module 239",
+      "description": "Auto-generated module for Java Fundamentals",
+      "topics": [
+        "Java Fundamentals"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0240",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 240",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0241",
+      "category": "Coding",
+      "title": "Stacks - Module 241",
+      "description": "Auto-generated module for Stacks",
+      "topics": [
+        "Stacks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0242",
+      "category": "Company",
+      "title": "Capgemini - Module 242",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0243",
+      "category": "CS",
+      "title": "SQL - Module 243",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0244",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 244",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0245",
+      "category": "Coding",
+      "title": "Graphs - Module 245",
+      "description": "Auto-generated module for Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0246",
+      "category": "Company",
+      "title": "Wipro - Module 246",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0247",
+      "category": "CS",
+      "title": "OOP - Module 247",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0248",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 248",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0249",
+      "category": "Coding",
+      "title": "Strings - Module 249",
+      "description": "Auto-generated module for Strings",
+      "topics": [
+        "Strings"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0250",
+      "category": "Company",
+      "title": "Google - Module 250",
+      "description": "Auto-generated module for Google",
+      "topics": [
+        "Google"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0251",
+      "category": "CS",
+      "title": "Computer Networks - Module 251",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0252",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 252",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0253",
+      "category": "Coding",
+      "title": "Dynamic Programming - Module 253",
+      "description": "Auto-generated module for Dynamic Programming",
+      "topics": [
+        "Dynamic Programming"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0254",
+      "category": "Company",
+      "title": "TCS - Module 254",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0255",
+      "category": "CS",
+      "title": "Operating Systems - Module 255",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0256",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 256",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0257",
+      "category": "Coding",
+      "title": "SQL - Module 257",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0258",
+      "category": "Company",
+      "title": "Wipro - Module 258",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0259",
+      "category": "CS",
+      "title": "Operating Systems - Module 259",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0260",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 260",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0261",
+      "category": "Coding",
+      "title": "Trees - Module 261",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0262",
+      "category": "Company",
+      "title": "TCS - Module 262",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0263",
+      "category": "CS",
+      "title": "Software Engineering - Module 263",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0264",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 264",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0265",
+      "category": "Coding",
+      "title": "Dynamic Programming - Module 265",
+      "description": "Auto-generated module for Dynamic Programming",
+      "topics": [
+        "Dynamic Programming"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0266",
+      "category": "Company",
+      "title": "Wipro - Module 266",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0267",
+      "category": "CS",
+      "title": "Computer Networks - Module 267",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0268",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 268",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0269",
+      "category": "Coding",
+      "title": "Arrays - Module 269",
+      "description": "Auto-generated module for Arrays",
+      "topics": [
+        "Arrays"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0270",
+      "category": "Company",
+      "title": "Adobe - Module 270",
+      "description": "Auto-generated module for Adobe",
+      "topics": [
+        "Adobe"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0271",
+      "category": "CS",
+      "title": "Software Engineering - Module 271",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0272",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 272",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0273",
+      "category": "Coding",
+      "title": "Heaps - Module 273",
+      "description": "Auto-generated module for Heaps",
+      "topics": [
+        "Heaps"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0274",
+      "category": "Company",
+      "title": "Wipro - Module 274",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0275",
+      "category": "CS",
+      "title": "System Design - Module 275",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0276",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 276",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0277",
+      "category": "Coding",
+      "title": "Linked Lists - Module 277",
+      "description": "Auto-generated module for Linked Lists",
+      "topics": [
+        "Linked Lists"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0278",
+      "category": "Company",
+      "title": "Accenture - Module 278",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0279",
+      "category": "CS",
+      "title": "Operating Systems - Module 279",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0280",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 280",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0281",
+      "category": "Coding",
+      "title": "SQL - Module 281",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0282",
+      "category": "Company",
+      "title": "Microsoft - Module 282",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0283",
+      "category": "CS",
+      "title": "SQL - Module 283",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0284",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 284",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0285",
+      "category": "Coding",
+      "title": "Sorting - Module 285",
+      "description": "Auto-generated module for Sorting",
+      "topics": [
+        "Sorting"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0286",
+      "category": "Company",
+      "title": "Cognizant - Module 286",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0287",
+      "category": "CS",
+      "title": "System Design - Module 287",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0288",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 288",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.971Z"
+    },
+    {
+      "id": "S-0289",
+      "category": "Coding",
+      "title": "Sorting - Module 289",
+      "description": "Auto-generated module for Sorting",
+      "topics": [
+        "Sorting"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0290",
+      "category": "Company",
+      "title": "Cognizant - Module 290",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0291",
+      "category": "CS",
+      "title": "DBMS - Module 291",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0292",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 292",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0293",
+      "category": "Coding",
+      "title": "Searching - Module 293",
+      "description": "Auto-generated module for Searching",
+      "topics": [
+        "Searching"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0294",
+      "category": "Company",
+      "title": "Infosys - Module 294",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0295",
+      "category": "CS",
+      "title": "Computer Networks - Module 295",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0296",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 296",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0297",
+      "category": "Coding",
+      "title": "Linked Lists - Module 297",
+      "description": "Auto-generated module for Linked Lists",
+      "topics": [
+        "Linked Lists"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0298",
+      "category": "Company",
+      "title": "Cognizant - Module 298",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0299",
+      "category": "CS",
+      "title": "OOP - Module 299",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0300",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 300",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0301",
+      "category": "Coding",
+      "title": "Graphs - Module 301",
+      "description": "Auto-generated module for Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0302",
+      "category": "Company",
+      "title": "Wipro - Module 302",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0303",
+      "category": "CS",
+      "title": "Computer Networks - Module 303",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0304",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 304",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0305",
+      "category": "Coding",
+      "title": "Dynamic Programming - Module 305",
+      "description": "Auto-generated module for Dynamic Programming",
+      "topics": [
+        "Dynamic Programming"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0306",
+      "category": "Company",
+      "title": "Infosys - Module 306",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0307",
+      "category": "CS",
+      "title": "Computer Networks - Module 307",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0308",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 308",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0309",
+      "category": "Coding",
+      "title": "Hashing - Module 309",
+      "description": "Auto-generated module for Hashing",
+      "topics": [
+        "Hashing"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0310",
+      "category": "Company",
+      "title": "Capgemini - Module 310",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0311",
+      "category": "CS",
+      "title": "System Design - Module 311",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0312",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 312",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0313",
+      "category": "Coding",
+      "title": "Heaps - Module 313",
+      "description": "Auto-generated module for Heaps",
+      "topics": [
+        "Heaps"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0314",
+      "category": "Company",
+      "title": "Wipro - Module 314",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0315",
+      "category": "CS",
+      "title": "Computer Networks - Module 315",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0316",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 316",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0317",
+      "category": "Coding",
+      "title": "Arrays - Module 317",
+      "description": "Auto-generated module for Arrays",
+      "topics": [
+        "Arrays"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0318",
+      "category": "Company",
+      "title": "Infosys - Module 318",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0319",
+      "category": "CS",
+      "title": "OOP - Module 319",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0320",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 320",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0321",
+      "category": "Coding",
+      "title": "Trees - Module 321",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0322",
+      "category": "Company",
+      "title": "Cognizant - Module 322",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0323",
+      "category": "CS",
+      "title": "Operating Systems - Module 323",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0324",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 324",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0325",
+      "category": "Coding",
+      "title": "Linked Lists - Module 325",
+      "description": "Auto-generated module for Linked Lists",
+      "topics": [
+        "Linked Lists"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0326",
+      "category": "Company",
+      "title": "Microsoft - Module 326",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0327",
+      "category": "CS",
+      "title": "SQL - Module 327",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0328",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 328",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0329",
+      "category": "Coding",
+      "title": "Searching - Module 329",
+      "description": "Auto-generated module for Searching",
+      "topics": [
+        "Searching"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0330",
+      "category": "Company",
+      "title": "Amazon - Module 330",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0331",
+      "category": "CS",
+      "title": "SQL - Module 331",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0332",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 332",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0333",
+      "category": "Coding",
+      "title": "Trees - Module 333",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0334",
+      "category": "Company",
+      "title": "Microsoft - Module 334",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0335",
+      "category": "CS",
+      "title": "SQL - Module 335",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0336",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 336",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0337",
+      "category": "Coding",
+      "title": "Linked Lists - Module 337",
+      "description": "Auto-generated module for Linked Lists",
+      "topics": [
+        "Linked Lists"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0338",
+      "category": "Company",
+      "title": "Microsoft - Module 338",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0339",
+      "category": "CS",
+      "title": "System Design - Module 339",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0340",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 340",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0341",
+      "category": "Coding",
+      "title": "Tries - Module 341",
+      "description": "Auto-generated module for Tries",
+      "topics": [
+        "Tries"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0342",
+      "category": "Company",
+      "title": "Infosys - Module 342",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0343",
+      "category": "CS",
+      "title": "SQL - Module 343",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0344",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 344",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0345",
+      "category": "Coding",
+      "title": "Heaps - Module 345",
+      "description": "Auto-generated module for Heaps",
+      "topics": [
+        "Heaps"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0346",
+      "category": "Company",
+      "title": "Microsoft - Module 346",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0347",
+      "category": "CS",
+      "title": "Software Engineering - Module 347",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0348",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 348",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0349",
+      "category": "Coding",
+      "title": "Greedy - Module 349",
+      "description": "Auto-generated module for Greedy",
+      "topics": [
+        "Greedy"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0350",
+      "category": "Company",
+      "title": "Cognizant - Module 350",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0351",
+      "category": "CS",
+      "title": "DBMS - Module 351",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0352",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 352",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0353",
+      "category": "Coding",
+      "title": "Hashing - Module 353",
+      "description": "Auto-generated module for Hashing",
+      "topics": [
+        "Hashing"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0354",
+      "category": "Company",
+      "title": "Google - Module 354",
+      "description": "Auto-generated module for Google",
+      "topics": [
+        "Google"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0355",
+      "category": "CS",
+      "title": "Operating Systems - Module 355",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0356",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 356",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0357",
+      "category": "Coding",
+      "title": "Trees - Module 357",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0358",
+      "category": "Company",
+      "title": "Amazon - Module 358",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0359",
+      "category": "CS",
+      "title": "OOP - Module 359",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0360",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 360",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0361",
+      "category": "Coding",
+      "title": "Strings - Module 361",
+      "description": "Auto-generated module for Strings",
+      "topics": [
+        "Strings"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0362",
+      "category": "Company",
+      "title": "Capgemini - Module 362",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0363",
+      "category": "CS",
+      "title": "SQL - Module 363",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0364",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 364",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0365",
+      "category": "Coding",
+      "title": "BST - Module 365",
+      "description": "Auto-generated module for BST",
+      "topics": [
+        "BST"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0366",
+      "category": "Company",
+      "title": "Adobe - Module 366",
+      "description": "Auto-generated module for Adobe",
+      "topics": [
+        "Adobe"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0367",
+      "category": "CS",
+      "title": "SQL - Module 367",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0368",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 368",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0369",
+      "category": "Coding",
+      "title": "Arrays - Module 369",
+      "description": "Auto-generated module for Arrays",
+      "topics": [
+        "Arrays"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0370",
+      "category": "Company",
+      "title": "Cognizant - Module 370",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0371",
+      "category": "CS",
+      "title": "Software Engineering - Module 371",
+      "description": "Auto-generated module for Software Engineering",
+      "topics": [
+        "Software Engineering"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0372",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 372",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0373",
+      "category": "Coding",
+      "title": "Linked Lists - Module 373",
+      "description": "Auto-generated module for Linked Lists",
+      "topics": [
+        "Linked Lists"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0374",
+      "category": "Company",
+      "title": "Capgemini - Module 374",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0375",
+      "category": "CS",
+      "title": "Java Fundamentals - Module 375",
+      "description": "Auto-generated module for Java Fundamentals",
+      "topics": [
+        "Java Fundamentals"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0376",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 376",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0377",
+      "category": "Coding",
+      "title": "Heaps - Module 377",
+      "description": "Auto-generated module for Heaps",
+      "topics": [
+        "Heaps"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0378",
+      "category": "Company",
+      "title": "Microsoft - Module 378",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0379",
+      "category": "CS",
+      "title": "SQL - Module 379",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0380",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 380",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0381",
+      "category": "Coding",
+      "title": "Tries - Module 381",
+      "description": "Auto-generated module for Tries",
+      "topics": [
+        "Tries"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0382",
+      "category": "Company",
+      "title": "Infosys - Module 382",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0383",
+      "category": "CS",
+      "title": "Java Fundamentals - Module 383",
+      "description": "Auto-generated module for Java Fundamentals",
+      "topics": [
+        "Java Fundamentals"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0384",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 384",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0385",
+      "category": "Coding",
+      "title": "Queues - Module 385",
+      "description": "Auto-generated module for Queues",
+      "topics": [
+        "Queues"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0386",
+      "category": "Company",
+      "title": "Cognizant - Module 386",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0387",
+      "category": "CS",
+      "title": "SQL - Module 387",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0388",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 388",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0389",
+      "category": "Coding",
+      "title": "Sorting - Module 389",
+      "description": "Auto-generated module for Sorting",
+      "topics": [
+        "Sorting"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0390",
+      "category": "Company",
+      "title": "Microsoft - Module 390",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0391",
+      "category": "CS",
+      "title": "DBMS - Module 391",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0392",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 392",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0393",
+      "category": "Coding",
+      "title": "Bit Manipulation - Module 393",
+      "description": "Auto-generated module for Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0394",
+      "category": "Company",
+      "title": "TCS - Module 394",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0395",
+      "category": "CS",
+      "title": "System Design - Module 395",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0396",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 396",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0397",
+      "category": "Coding",
+      "title": "Sorting - Module 397",
+      "description": "Auto-generated module for Sorting",
+      "topics": [
+        "Sorting"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0398",
+      "category": "Company",
+      "title": "Microsoft - Module 398",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0399",
+      "category": "CS",
+      "title": "Computer Networks - Module 399",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0400",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 400",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0401",
+      "category": "Coding",
+      "title": "Tries - Module 401",
+      "description": "Auto-generated module for Tries",
+      "topics": [
+        "Tries"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0402",
+      "category": "Company",
+      "title": "Amazon - Module 402",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0403",
+      "category": "CS",
+      "title": "Operating Systems - Module 403",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0404",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 404",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0405",
+      "category": "Coding",
+      "title": "Heaps - Module 405",
+      "description": "Auto-generated module for Heaps",
+      "topics": [
+        "Heaps"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0406",
+      "category": "Company",
+      "title": "Infosys - Module 406",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0407",
+      "category": "CS",
+      "title": "DBMS - Module 407",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0408",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 408",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0409",
+      "category": "Coding",
+      "title": "Sorting - Module 409",
+      "description": "Auto-generated module for Sorting",
+      "topics": [
+        "Sorting"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0410",
+      "category": "Company",
+      "title": "Infosys - Module 410",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0411",
+      "category": "CS",
+      "title": "Operating Systems - Module 411",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0412",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 412",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0413",
+      "category": "Coding",
+      "title": "Trees - Module 413",
+      "description": "Auto-generated module for Trees",
+      "topics": [
+        "Trees"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0414",
+      "category": "Company",
+      "title": "Amazon - Module 414",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0415",
+      "category": "CS",
+      "title": "DBMS - Module 415",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0416",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 416",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0417",
+      "category": "Coding",
+      "title": "Strings - Module 417",
+      "description": "Auto-generated module for Strings",
+      "topics": [
+        "Strings"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0418",
+      "category": "Company",
+      "title": "Cognizant - Module 418",
+      "description": "Auto-generated module for Cognizant",
+      "topics": [
+        "Cognizant"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0419",
+      "category": "CS",
+      "title": "Java Fundamentals - Module 419",
+      "description": "Auto-generated module for Java Fundamentals",
+      "topics": [
+        "Java Fundamentals"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0420",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 420",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0421",
+      "category": "Coding",
+      "title": "Tries - Module 421",
+      "description": "Auto-generated module for Tries",
+      "topics": [
+        "Tries"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0422",
+      "category": "Company",
+      "title": "Adobe - Module 422",
+      "description": "Auto-generated module for Adobe",
+      "topics": [
+        "Adobe"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0423",
+      "category": "CS",
+      "title": "Operating Systems - Module 423",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0424",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 424",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0425",
+      "category": "Coding",
+      "title": "Graphs - Module 425",
+      "description": "Auto-generated module for Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0426",
+      "category": "Company",
+      "title": "Adobe - Module 426",
+      "description": "Auto-generated module for Adobe",
+      "topics": [
+        "Adobe"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0427",
+      "category": "CS",
+      "title": "SQL - Module 427",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0428",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 428",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0429",
+      "category": "Coding",
+      "title": "BST - Module 429",
+      "description": "Auto-generated module for BST",
+      "topics": [
+        "BST"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0430",
+      "category": "Company",
+      "title": "Infosys - Module 430",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0431",
+      "category": "CS",
+      "title": "DBMS - Module 431",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0432",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 432",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0433",
+      "category": "Coding",
+      "title": "Backtracking - Module 433",
+      "description": "Auto-generated module for Backtracking",
+      "topics": [
+        "Backtracking"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0434",
+      "category": "Company",
+      "title": "Capgemini - Module 434",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0435",
+      "category": "CS",
+      "title": "DBMS - Module 435",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0436",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 436",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0437",
+      "category": "Coding",
+      "title": "Strings - Module 437",
+      "description": "Auto-generated module for Strings",
+      "topics": [
+        "Strings"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0438",
+      "category": "Company",
+      "title": "Infosys - Module 438",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0439",
+      "category": "CS",
+      "title": "DBMS - Module 439",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0440",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 440",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0441",
+      "category": "Coding",
+      "title": "Graphs - Module 441",
+      "description": "Auto-generated module for Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0442",
+      "category": "Company",
+      "title": "TCS - Module 442",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0443",
+      "category": "CS",
+      "title": "System Design - Module 443",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0444",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 444",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.972Z"
+    },
+    {
+      "id": "S-0445",
+      "category": "Coding",
+      "title": "Backtracking - Module 445",
+      "description": "Auto-generated module for Backtracking",
+      "topics": [
+        "Backtracking"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0446",
+      "category": "Company",
+      "title": "Microsoft - Module 446",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0447",
+      "category": "CS",
+      "title": "SQL - Module 447",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0448",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 448",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0449",
+      "category": "Coding",
+      "title": "Queues - Module 449",
+      "description": "Auto-generated module for Queues",
+      "topics": [
+        "Queues"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0450",
+      "category": "Company",
+      "title": "Adobe - Module 450",
+      "description": "Auto-generated module for Adobe",
+      "topics": [
+        "Adobe"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0451",
+      "category": "CS",
+      "title": "OOP - Module 451",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0452",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 452",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0453",
+      "category": "Coding",
+      "title": "SQL - Module 453",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0454",
+      "category": "Company",
+      "title": "Microsoft - Module 454",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0455",
+      "category": "CS",
+      "title": "DBMS - Module 455",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0456",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 456",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0457",
+      "category": "Coding",
+      "title": "Arrays - Module 457",
+      "description": "Auto-generated module for Arrays",
+      "topics": [
+        "Arrays"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0458",
+      "category": "Company",
+      "title": "Wipro - Module 458",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0459",
+      "category": "CS",
+      "title": "SQL - Module 459",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0460",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 460",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0461",
+      "category": "Coding",
+      "title": "BST - Module 461",
+      "description": "Auto-generated module for BST",
+      "topics": [
+        "BST"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0462",
+      "category": "Company",
+      "title": "Wipro - Module 462",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0463",
+      "category": "CS",
+      "title": "SQL - Module 463",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0464",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 464",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0465",
+      "category": "Coding",
+      "title": "BST - Module 465",
+      "description": "Auto-generated module for BST",
+      "topics": [
+        "BST"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0466",
+      "category": "Company",
+      "title": "Capgemini - Module 466",
+      "description": "Auto-generated module for Capgemini",
+      "topics": [
+        "Capgemini"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0467",
+      "category": "CS",
+      "title": "SQL - Module 467",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0468",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 468",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0469",
+      "category": "Coding",
+      "title": "Arrays - Module 469",
+      "description": "Auto-generated module for Arrays",
+      "topics": [
+        "Arrays"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0470",
+      "category": "Company",
+      "title": "Accenture - Module 470",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0471",
+      "category": "CS",
+      "title": "Computer Networks - Module 471",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0472",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 472",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0473",
+      "category": "Coding",
+      "title": "Tries - Module 473",
+      "description": "Auto-generated module for Tries",
+      "topics": [
+        "Tries"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0474",
+      "category": "Company",
+      "title": "Google - Module 474",
+      "description": "Auto-generated module for Google",
+      "topics": [
+        "Google"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0475",
+      "category": "CS",
+      "title": "OOP - Module 475",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0476",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 476",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0477",
+      "category": "Coding",
+      "title": "Searching - Module 477",
+      "description": "Auto-generated module for Searching",
+      "topics": [
+        "Searching"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0478",
+      "category": "Company",
+      "title": "Amazon - Module 478",
+      "description": "Auto-generated module for Amazon",
+      "topics": [
+        "Amazon"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0479",
+      "category": "CS",
+      "title": "DBMS - Module 479",
+      "description": "Auto-generated module for DBMS",
+      "topics": [
+        "DBMS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0480",
+      "category": "Aptitude",
+      "title": "Puzzles - Module 480",
+      "description": "Auto-generated module for Puzzles",
+      "topics": [
+        "Puzzles"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0481",
+      "category": "Coding",
+      "title": "Heaps - Module 481",
+      "description": "Auto-generated module for Heaps",
+      "topics": [
+        "Heaps"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0482",
+      "category": "Company",
+      "title": "Infosys - Module 482",
+      "description": "Auto-generated module for Infosys",
+      "topics": [
+        "Infosys"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0483",
+      "category": "CS",
+      "title": "System Design - Module 483",
+      "description": "Auto-generated module for System Design",
+      "topics": [
+        "System Design"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0484",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 484",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0485",
+      "category": "Coding",
+      "title": "BST - Module 485",
+      "description": "Auto-generated module for BST",
+      "topics": [
+        "BST"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0486",
+      "category": "Company",
+      "title": "Accenture - Module 486",
+      "description": "Auto-generated module for Accenture",
+      "topics": [
+        "Accenture"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0487",
+      "category": "CS",
+      "title": "Operating Systems - Module 487",
+      "description": "Auto-generated module for Operating Systems",
+      "topics": [
+        "Operating Systems"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0488",
+      "category": "Aptitude",
+      "title": "Verbal Ability - Module 488",
+      "description": "Auto-generated module for Verbal Ability",
+      "topics": [
+        "Verbal Ability"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0489",
+      "category": "Coding",
+      "title": "Heaps - Module 489",
+      "description": "Auto-generated module for Heaps",
+      "topics": [
+        "Heaps"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0490",
+      "category": "Company",
+      "title": "Wipro - Module 490",
+      "description": "Auto-generated module for Wipro",
+      "topics": [
+        "Wipro"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0491",
+      "category": "CS",
+      "title": "Computer Networks - Module 491",
+      "description": "Auto-generated module for Computer Networks",
+      "topics": [
+        "Computer Networks"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0492",
+      "category": "Aptitude",
+      "title": "Quantitative - Module 492",
+      "description": "Auto-generated module for Quantitative",
+      "topics": [
+        "Quantitative"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0493",
+      "category": "Coding",
+      "title": "Strings - Module 493",
+      "description": "Auto-generated module for Strings",
+      "topics": [
+        "Strings"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0494",
+      "category": "Company",
+      "title": "Microsoft - Module 494",
+      "description": "Auto-generated module for Microsoft",
+      "topics": [
+        "Microsoft"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0495",
+      "category": "CS",
+      "title": "OOP - Module 495",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0496",
+      "category": "Aptitude",
+      "title": "Data Interpretation - Module 496",
+      "description": "Auto-generated module for Data Interpretation",
+      "topics": [
+        "Data Interpretation"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0497",
+      "category": "Coding",
+      "title": "SQL - Module 497",
+      "description": "Auto-generated module for SQL",
+      "topics": [
+        "SQL"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0498",
+      "category": "Company",
+      "title": "TCS - Module 498",
+      "description": "Auto-generated module for TCS",
+      "topics": [
+        "TCS"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0499",
+      "category": "CS",
+      "title": "OOP - Module 499",
+      "description": "Auto-generated module for OOP",
+      "topics": [
+        "OOP"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    },
+    {
+      "id": "S-0500",
+      "category": "Aptitude",
+      "title": "Logical Reasoning - Module 500",
+      "description": "Auto-generated module for Logical Reasoning",
+      "topics": [
+        "Logical Reasoning"
+      ],
+      "createdAt": "2026-07-11T05:16:59.973Z"
+    }
+  ]
+}

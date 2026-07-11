@@ -16,7 +16,7 @@ npm install
 npm run generate-content -- --sections 500 --questions 2000
 ```
 
-3. Generated files are written to `src/data/generated/sections.json` and `src/data/generated/questions.json`.
+3. Generated files are written to `public/data/generated/sections.json` and `public/data/generated/questions.json`.
 
 Next steps:
 - Wire these files into the UI components (`MockAssessments.jsx`, `QuestionBank.jsx`, `ResourceHub.jsx`).

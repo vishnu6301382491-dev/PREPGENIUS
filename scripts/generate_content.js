@@ -71,7 +71,7 @@ async function main(){
   const sectionsCount = parseInt(getArg('--sections', '500'), 10);
   const questionsCount = parseInt(getArg('--questions', '2000'), 10);
 
-  const outDir = path.resolve(process.cwd(), 'src', 'data', 'generated');
+  const outDir = path.resolve(process.cwd(), 'public', 'data', 'generated');
   await fs.mkdir(outDir, { recursive: true });
 
   const codingTopics = ['Arrays','Strings','Linked Lists','Stacks','Queues','Trees','BST','Graphs','Dynamic Programming','Recursion','Backtracking','Greedy','Heaps','Hashing','Sorting','Searching','Bit Manipulation','Tries','SQL'];

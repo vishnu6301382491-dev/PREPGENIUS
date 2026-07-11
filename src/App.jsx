@@ -1,16 +1,7 @@
-import React, { useState, useEffect, useMemo, useContext } from 'react';
+import React, { lazy, Suspense, useState, useEffect, useMemo, useContext } from 'react';
 import Sidebar from './components/Sidebar';
 import TopNav from './components/TopNav';
 import MobileBottomNav from './components/MobileBottomNav';
-import Dashboard from './components/Dashboard';
-import Roadmap from './components/Roadmap';
-import QuestionBank from './components/QuestionBank';
-import CodingWorkspace from './components/CodingWorkspace';
-import MockAssessments from './components/MockAssessments';
-import AIInterviewAssistant from './components/AIInterviewAssistant';
-import ResourceHub from './components/ResourceHub';
-import Leaderboard from './components/Leaderboard';
-import ProfileSettings from './components/ProfileSettings';
 import Login from './components/Login';
 import Signup from './components/Signup';
 import { ThemeContext } from './contexts/ThemeContext';
@@ -19,22 +10,35 @@ import { dsaQuestions } from './data/dsaQuestions';
 import { codingPracticeQuestions } from './data/codingQuestionBank';
 import { aptitudeQuestions } from './data/aptitudeQuestions';
 import { subjectQuestions } from './data/subjectQuestions';
-import generatedData from './data/generated/questions.json';
 import './App.css';
+
+const Dashboard = lazy(() => import('./components/Dashboard'));
+const Roadmap = lazy(() => import('./components/Roadmap'));
+const QuestionBank = lazy(() => import('./components/QuestionBank'));
+const CodingWorkspace = lazy(() => import('./components/CodingWorkspace'));
+const MockAssessments = lazy(() => import('./components/MockAssessments'));
+const AIInterviewAssistant = lazy(() => import('./components/AIInterviewAssistant'));
+const ResourceHub = lazy(() => import('./components/ResourceHub'));
+const Leaderboard = lazy(() => import('./components/Leaderboard'));
+const ProfileSettings = lazy(() => import('./components/ProfileSettings'));
 
 export default function App() {
   const { theme, toggle } = useContext(ThemeContext);
+  const [generatedQuestions, setGeneratedQuestions] = useState([]);
+  const [generatedQuestionsReady, setGeneratedQuestionsReady] = useState(false);
+  const [generatedQuestionsError, setGeneratedQuestionsError] = useState(null);
+
   // All questions merged into one unified array
   const allQuestions = useMemo(() => [
     ...dsaQuestions,
     ...codingPracticeQuestions,
-    ...(generatedData?.questions || []),
+    ...generatedQuestions,
     ...aptitudeQuestions,
     ...subjectQuestions,
   ].reduce((acc, question) => {
     if (!acc.some(item => item.id === question.id)) acc.push(question);
     return acc;
-  }, []), []);
+  }, []), [generatedQuestions]);
   const codingQuestions = useMemo(() => allQuestions.filter(question => question.questionType === 'coding'), [allQuestions]);
 
   // Navigation Routing Tab
@@ -117,6 +121,50 @@ export default function App() {
   const [mockHistory, setMockHistory] = useState(() => {
     try { return JSON.parse(localStorage.getItem('pg_mock_history') || '[]'); } catch { return []; }
   });
+
+  useEffect(() => {
+    let cancelled = false;
+
+    if (!authToken) {
+      setGeneratedQuestions([]);
+      setGeneratedQuestionsReady(false);
+      setGeneratedQuestionsError(null);
+      return () => {};
+    }
+
+    const loadGeneratedQuestions = async () => {
+      setGeneratedQuestionsReady(false);
+      setGeneratedQuestionsError(null);
+
+      try {
+        const response = await fetch('/data/generated/questions.json');
+        if (!response.ok) {
+          throw new Error(`Failed to load generated questions (${response.status})`);
+        }
+
+        const data = await response.json();
+        if (!cancelled) {
+          setGeneratedQuestions(Array.isArray(data?.questions) ? data.questions : []);
+        }
+      } catch (error) {
+        if (!cancelled) {
+          console.warn('PrepGenius generated questions could not be loaded.', error);
+          setGeneratedQuestions([]);
+          setGeneratedQuestionsError(error instanceof Error ? error.message : String(error));
+        }
+      } finally {
+        if (!cancelled) {
+          setGeneratedQuestionsReady(true);
+        }
+      }
+    };
+
+    loadGeneratedQuestions();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [authToken]);
 
   // Sync to localStorage
   useEffect(() => { localStorage.setItem('pg_solved', JSON.stringify(solvedQuestions)); }, [solvedQuestions]);
@@ -237,6 +285,26 @@ export default function App() {
     setActiveTab(tab);
     setMobileSidebarOpen(false);
   };
+
+  if (authToken && !generatedQuestionsReady) {
+    return (
+      <div className={`app-shell ${theme === 'light' ? 'theme-light' : 'theme-dark'}`}>
+        <main className="app-main" style={{ minHeight: '100vh', display: 'grid', placeItems: 'center' }}>
+          <div className="glass-card" style={{ padding: '1.5rem 1.75rem', maxWidth: '520px', textAlign: 'center' }}>
+            <h2 style={{ marginBottom: '0.5rem' }}>Loading your practice library</h2>
+            <p style={{ color: 'var(--text-secondary)', lineHeight: '1.6' }}>
+              We are fetching the generated question catalog outside the main bundle so the app starts faster.
+            </p>
+            {generatedQuestionsError && (
+              <p style={{ marginTop: '0.75rem', color: 'var(--color-warning)', fontSize: '0.9rem' }}>
+                {generatedQuestionsError}
+              </p>
+            )}
+          </div>
+        </main>
+      </div>
+    );
+  }
 
   // ─── Router ────────────────────────────────────────────────────────────────
   const renderActiveComponent = () => {
@@ -390,7 +458,18 @@ export default function App() {
       />
 
       <main className="app-main">
-        {renderActiveComponent()}
+        <Suspense
+          fallback={(
+            <div className="glass-card" style={{ padding: '1.5rem 1.75rem', maxWidth: '520px', margin: '0 auto', textAlign: 'center' }}>
+              <h2 style={{ marginBottom: '0.5rem' }}>Loading this section</h2>
+              <p style={{ color: 'var(--text-secondary)', lineHeight: '1.6' }}>
+                The selected screen is being split into a separate chunk so the app shell stays lightweight.
+              </p>
+            </div>
+          )}
+        >
+          {renderActiveComponent()}
+        </Suspense>
       </main>
 
       <MobileBottomNav activeTab={activeTab} onNavigate={navigateTo} />
