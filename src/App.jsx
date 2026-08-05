@@ -137,7 +137,8 @@ export default function App() {
       setGeneratedQuestionsError(null);
 
       try {
-        const response = await fetch('/data/generated/questions.json');
+        const baseUrl = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+        const response = await fetch(`${baseUrl}data/generated/questions.json`);
         if (!response.ok) {
           throw new Error(`Failed to load generated questions (${response.status})`);
         }

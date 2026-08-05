@@ -1,436 +1,450 @@
-import React, { useState, useEffect } from 'react';
-import { Play, Send, RotateCcw, CheckCircle, Terminal, BookOpen } from 'lucide-react';
-import runInWorker from '../utils/runInWorker';
-import CodingQuestionTemplate from './CodingQuestionTemplate';
+import React, { useState, useEffect, useContext } from 'react';
+import {
+  Play,
+  Send,
+  RotateCcw,
+  Sparkles,
+  Maximize2,
+  Minimize2,
+  ChevronDown,
+  Code2,
+  Sliders,
+  Sun,
+  Moon,
+  HelpCircle,
+  FileText,
+  Lightbulb,
+  CheckCircle2,
+  ExternalLink,
+  BookOpen
+} from 'lucide-react';
+import { ThemeContext } from '../contexts/ThemeContext';
+import OJPanelResizer from './oj/OJPanelResizer';
+import OJMonacoEditor, { LANGUAGE_TEMPLATES } from './oj/OJMonacoEditor';
+import OJConsolePanel from './oj/OJConsolePanel';
+import OJAIAssistant from './oj/OJAIAssistant';
+import { judgeSubmission, executeSinglePiston, OJ_STATUS_CODES } from '../utils/ojExecutionEngine';
 
-export default function CodingWorkspace({ 
-  questions, 
-  selectedQuestionId, 
-  setSelectedQuestionId, 
-  solvedQuestions, 
-  markQuestionSolved, 
-  customCode, 
-  saveCustomCode, 
-  submissions, 
+const SUPPORTED_LANGUAGES = [
+  { id: 'javascript', label: 'JavaScript' },
+  { id: 'typescript', label: 'TypeScript' },
+  { id: 'python', label: 'Python 3' },
+  { id: 'cpp', label: 'C++ (GCC)' },
+  { id: 'c', label: 'C (GCC)' },
+  { id: 'java', label: 'Java 15' },
+  { id: 'go', label: 'Go' },
+  { id: 'rust', label: 'Rust' },
+  { id: 'kotlin', label: 'Kotlin' },
+  { id: 'swift', label: 'Swift' }
+];
+
+export default function CodingWorkspace({
+  questions = [],
+  selectedQuestionId,
+  setSelectedQuestionId,
+  solvedQuestions = {},
+  markQuestionSolved,
+  customCode = {},
+  saveCustomCode,
+  submissions = [],
   addSubmission,
   profile
 }) {
-  // Find current question or default to first one
+  const { theme } = useContext(ThemeContext);
   const currentQuestion = questions.find(q => q.id === selectedQuestionId) || questions[0];
-  const templateLanguages = Object.keys(currentQuestion?.templates || {});
 
-  const defaultLang = templateLanguages.includes('sql')
-    ? 'sql'
-    : templateLanguages.includes(profile.language)
-      ? profile.language
-      : templateLanguages[0] || 'javascript';
-  const [language, setLanguage] = useState(defaultLang);
+  const [language, setLanguage] = useState(() => profile?.language || 'javascript');
   const [code, setCode] = useState('');
-  const [consoleTab, setConsoleTab] = useState('output'); // 'output' or 'custom' or 'submissions'
-  const [customInput, setCustomInput] = useState('');
-  const [running, setRunning] = useState(false);
-  const [consoleLogs, setConsoleLogs] = useState([]);
-  const currentAttemptCount = submissions.filter(submission => submission.questionId === currentQuestion?.id).length;
+  const [fontSize, setFontSize] = useState(14);
+  const [minimapEnabled, setMinimapEnabled] = useState(false);
+  const [wordWrap, setWordWrap] = useState('on');
+  const [isFullscreen, setIsFullscreen] = useState(false);
 
-  // Sync language with profile preferred language when currentQuestion changes
-  useEffect(() => {
-    const nextLanguage = templateLanguages.includes('sql')
-      ? 'sql'
-      : templateLanguages.includes(profile.language)
-        ? profile.language
-        : templateLanguages[0] || 'javascript';
-    setLanguage(nextLanguage);
-  }, [selectedQuestionId, profile.language, currentQuestion?.id]);
+  // Console & Execution State
+  const [consoleTab, setConsoleTab] = useState('testcases');
+  const [customInput, setCustomInput] = useState('nums = [2, 7, 11, 15]\ntarget = 9');
+  const [isExecuting, setIsExecuting] = useState(false);
+  const [executionStage, setExecutionStage] = useState('');
+  const [executionResult, setExecutionResult] = useState(null);
 
-  // Load template code or user's saved code
+  // AI Drawer State
+  const [showAiDrawer, setShowAiDrawer] = useState(false);
+  const [isBottomCollapsed, setIsBottomCollapsed] = useState(false);
+  const [problemTab, setProblemTab] = useState('description'); // 'description', 'solution', 'hints'
+
+  // Load starter template or saved draft when question or language changes
   useEffect(() => {
+    if (!currentQuestion) return;
+
+    const savedKey = `${currentQuestion.id}_${language}`;
+    if (customCode[savedKey]) {
+      setCode(customCode[savedKey]);
+    } else if (currentQuestion.templates && currentQuestion.templates[language]) {
+      setCode(currentQuestion.templates[language]);
+    } else {
+      setCode(LANGUAGE_TEMPLATES[language] || LANGUAGE_TEMPLATES.javascript);
+    }
+  }, [currentQuestion, language, customCode]);
+
+  const handleCodeChange = (newCode) => {
+    setCode(newCode);
     if (currentQuestion) {
       const savedKey = `${currentQuestion.id}_${language}`;
-      if (customCode[savedKey]) {
-        setCode(customCode[savedKey]);
-      } else {
-        setCode(currentQuestion.templates[language] || currentQuestion.templates[templateLanguages[0]] || '');
+      saveCustomCode(savedKey, newCode);
+    }
+  };
+
+  const handleResetTemplate = () => {
+    if (window.confirm('Reset code editor to starter template?')) {
+      const template = (currentQuestion?.templates && currentQuestion.templates[language]) || LANGUAGE_TEMPLATES[language] || '';
+      setCode(template);
+      if (currentQuestion) {
+        saveCustomCode(`${currentQuestion.id}_${language}`, template);
       }
     }
-    // Load custom input template
-    if (currentQuestion && currentQuestion.id === 'two-sum') {
-      setCustomInput('nums = [3, 2, 4]\ntarget = 6');
-    } else if (currentQuestion && currentQuestion.id === 'valid-anagram') {
-      setCustomInput('s = "rat"\nt&nbsp;=&nbsp;"car"');
-    } else if (currentQuestion && currentQuestion.id === 'valid-parentheses') {
-      setCustomInput('s = "()[]{}"');
-    } else if (currentQuestion && currentQuestion.id === 'climbing-stairs') {
-      setCustomInput('n = 4');
-    } else if (currentQuestion && currentQuestion.id === 'coin-change') {
-      setCustomInput('coins = [1, 2, 5]\namount = 11');
-    } else {
-      setCustomInput('// Enter test inputs');
-    }
-    setConsoleLogs([{ type: 'meta', text: 'Console initialized. Write code and hit Run.' }]);
-  }, [currentQuestion, language, templateLanguages]);
-
-  const handleCodeChange = (val) => {
-    setCode(val);
-    const savedKey = `${currentQuestion.id}_${language}`;
-    saveCustomCode(savedKey, val);
   };
 
-  const handleReset = () => {
-    if (window.confirm("Are you sure you want to reset the editor to the starter template?")) {
-      const template = currentQuestion.templates[language] || '';
-      setCode(template);
-      const savedKey = `${currentQuestion.id}_${language}`;
-      saveCustomCode(savedKey, template);
-    }
-  };
-
-  const handleRun = () => {
-    setRunning(true);
+  const handleRunCode = async () => {
+    setIsExecuting(true);
+    setExecutionStage('Compiling & Executing...');
     setConsoleTab('output');
-    setConsoleLogs([{ type: 'meta', text: 'Running test cases...' }]);
-    // For JavaScript, run code in a Web Worker sandbox and capture output.
-    if (language === 'javascript' || language === 'js') {
-      runInWorker(code, customInput).then(res => {
-        if (res.success) {
-          const msgs = [];
-          msgs.push({ type: 'meta', text: 'Compilation: Successful' });
-          if (res.output) msgs.push({ type: 'success', text: res.output });
-          if (res.returnValue !== null && res.returnValue !== undefined) msgs.push({ type: 'meta', text: `Return: ${JSON.stringify(res.returnValue)}` });
-          msgs.push({ type: 'meta', text: `Execution Time: ${res.runtimeMs} ms` });
-          setConsoleLogs(msgs);
-        } else {
-          setConsoleLogs([{ type: 'meta', text: 'Compilation: Failed' }, { type: 'error', text: res.error || 'Unknown error' }]);
-        }
-        setRunning(false);
-      }).catch(err => {
-        setConsoleLogs([{ type: 'error', text: err && err.message ? err.message : String(err) }]);
-        setRunning(false);
+
+    try {
+      const singleRes = await executeSinglePiston(language, code, customInput);
+      setExecutionResult({
+        status: singleRes.success ? OJ_STATUS_CODES.ACCEPTED : (singleRes.isCompileError ? OJ_STATUS_CODES.COMPILATION_ERROR : OJ_STATUS_CODES.RUNTIME_ERROR),
+        stdout: singleRes.stdout,
+        stderr: singleRes.stderr,
+        output: singleRes.output,
+        runtimeMs: singleRes.runtimeMs,
+        memoryMb: singleRes.memoryMb,
+        errorText: singleRes.stderr || (singleRes.success ? null : singleRes.output),
+        firstErrorLine: singleRes.errorLine,
+        sampleResults: [{
+          id: 1,
+          input: customInput,
+          stdout: singleRes.stdout || singleRes.output,
+          runtimeMs: singleRes.runtimeMs,
+          memoryMb: singleRes.memoryMb,
+          status: singleRes.success ? OJ_STATUS_CODES.ACCEPTED : OJ_STATUS_CODES.WRONG_ANSWER
+        }]
       });
-    } else {
-      // Non-JS languages: keep existing simulated behavior
-      setTimeout(() => {
-        if (currentQuestion.validator) {
-          const result = currentQuestion.validator(code, language);
-          if (result.success) {
-            setConsoleLogs([
-              { type: 'meta', text: 'Compilation: Successful' },
-              { type: 'success', text: result.message },
-              { type: 'meta', text: `Execution Time: ${result.runtime || '3ms'} | Memory: ${result.space || '40 MB'}` }
-            ]);
-          } else {
-            setConsoleLogs([
-              { type: 'meta', text: 'Compilation: Successful' },
-              { type: 'error', text: result.error ? `SyntaxError / Runtime Error: ${result.error}` : `Test Case Failure: ${result.message}` }
-            ]);
-          }
-        } else {
-          // Fallback simulation
-          setConsoleLogs([
-            { type: 'meta', text: 'Compilation: Successful' },
-            { type: 'success', text: 'All mock test cases passed successfully!' },
-            { type: 'meta', text: 'Execution Time: 4ms | Memory: 42.1 MB' }
-          ]);
-        }
-        setRunning(false);
-      }, 1200);
+    } catch (err) {
+      setExecutionResult({
+        status: OJ_STATUS_CODES.RUNTIME_ERROR,
+        errorText: String(err.message || err),
+        runtimeMs: 0,
+        memoryMb: 0
+      });
+    } finally {
+      setIsExecuting(false);
+      setExecutionStage('');
     }
   };
 
-  const handleSubmit = () => {
-    setRunning(true);
-    setConsoleTab('output');
-    setConsoleLogs([{ type: 'meta', text: 'Submitting solution to judge...' }]);
-    // For JavaScript, execute in worker and perform a simple acceptance check: no runtime error
-    if (language === 'javascript' || language === 'js') {
-      runInWorker(code, customInput).then(res => {
-        const runtime = res.runtimeMs ? `${res.runtimeMs} ms` : 'N/A';
-        const memory = 'N/A';
-        if (res.success) {
-          setConsoleLogs([
-            { type: 'success', text: `Accepted - Execution finished.` },
-            { type: 'meta', text: `XP Awarded: +100 XP` },
-            { type: 'meta', text: `Runtime: ${runtime} | Memory: ${memory}` }
-          ]);
-          markQuestionSolved(currentQuestion.id);
-        } else {
-          setConsoleLogs([{ type: 'error', text: `Error: ${res.error || 'Runtime/Error'}` }]);
-        }
+  const handleSubmitSolution = async () => {
+    setIsExecuting(true);
+    setExecutionStage('Running Hidden & Visible Test Cases...');
+    setConsoleTab('verdict');
 
-        addSubmission({
-          questionId: currentQuestion.id,
-          questionTitle: currentQuestion.title,
-          timestamp: new Date().toLocaleTimeString() + ' ' + new Date().toLocaleDateString(),
-          language,
-          status: res.success ? 'Accepted' : 'Failed',
-          runtime: runtime,
-          memory
-        });
-
-        setRunning(false);
-      }).catch(err => {
-        setConsoleLogs([{ type: 'error', text: String(err) }]);
-        setRunning(false);
+    try {
+      const judgeRes = await judgeSubmission({
+        question: currentQuestion,
+        code,
+        language,
+        customInput
       });
-    } else {
-      // fallback simulated judge
-      setTimeout(() => {
-        let isPassed = false;
-        let runtime = '4ms';
-        let memory = '41 MB';
-        let msg = '';
 
-        if (currentQuestion.validator) {
-          const result = currentQuestion.validator(code, language);
-          if (result.success) {
-            isPassed = true;
-            runtime = result.runtime || '3ms';
-            memory = result.space || '41 MB';
-            msg = 'Accepted! All test cases passed.';
-          } else {
-            isPassed = false;
-            msg = result.error ? `Error: ${result.error}` : `Failure: ${result.message}`;
-          }
-        } else {
-          isPassed = true;
-          msg = 'Accepted! All test cases passed.';
-        }
+      setExecutionResult(judgeRes);
 
-        if (isPassed) {
-          setConsoleLogs([
-            { type: 'success', text: `Accepted - 100% test cases passed.` },
-            { type: 'meta', text: `XP Awarded: +100 XP` },
-            { type: 'meta', text: `Runtime: ${runtime} | Memory: ${memory}` }
-          ]);
-          markQuestionSolved(currentQuestion.id);
-        } else {
-          setConsoleLogs([
-            { type: 'error', text: `Wrong Answer / Error` },
-            { type: 'error', text: msg }
-          ]);
-        }
+      // Record submission
+      const subRecord = {
+        id: judgeRes.submissionId,
+        questionId: currentQuestion.id,
+        questionTitle: currentQuestion.title,
+        status: judgeRes.status.label,
+        runtimeMs: judgeRes.runtimeMs,
+        memoryMb: judgeRes.memoryMb,
+        language,
+        code,
+        timestamp: judgeRes.timestamp
+      };
+      addSubmission(subRecord);
 
-        addSubmission({
-          questionId: currentQuestion.id,
-          questionTitle: currentQuestion.title,
-          timestamp: new Date().toLocaleTimeString() + ' ' + new Date().toLocaleDateString(),
-          language,
-          status: isPassed ? 'Accepted' : 'Failed',
-          runtime,
-          memory
-        });
-
-        setRunning(false);
-      }, 1500);
+      if (judgeRes.status.code === 'ACCEPTED') {
+        markQuestionSolved(currentQuestion.id);
+      }
+    } catch (err) {
+      setExecutionResult({
+        status: OJ_STATUS_CODES.RUNTIME_ERROR,
+        errorText: String(err.message || err),
+        runtimeMs: 0,
+        memoryMb: 0
+      });
+    } finally {
+      setIsExecuting(false);
+      setExecutionStage('');
     }
   };
 
-  // Generate line numbers helper
-  const lineCount = code.split('\n').length;
-  const lineNumbers = Array.from({ length: Math.max(lineCount, 15) }, (_, i) => i + 1);
+  const toggleFullscreen = () => {
+    if (!document.fullscreenElement) {
+      document.documentElement.requestFullscreen().catch(() => {});
+      setIsFullscreen(true);
+    } else {
+      document.exitFullscreen().catch(() => {});
+      setIsFullscreen(false);
+    }
+  };
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: '1rem' }}>
-      
-      {/* Top Question Switcher dropdown for quick swap inside Workspace */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', backgroundColor: 'var(--bg-surface-card)', padding: '0.75rem 1rem', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
-        <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
-          <BookOpen size={18} style={{ color: 'var(--color-primary)' }} />
-          <span style={{ fontSize: '0.9rem', fontWeight: 'bold' }}>Active Problem:</span>
-          <select 
-            className="form-select" 
-            style={{ width: '220px', padding: '0.4rem', fontSize: '0.9rem' }}
-            value={selectedQuestionId}
-            onChange={(e) => setSelectedQuestionId(e.target.value)}
-          >
-            {questions.map(q => (
-              <option key={q.id} value={q.id}>{q.title} ({q.difficulty})</option>
-            ))}
-          </select>
-        </div>
+    <div className={`oj-workspace-container ${isFullscreen ? 'fullscreen-mode' : ''}`}>
+      {/* OJ Navigation Header */}
+      <header className="oj-header-bar glass-card">
+        <div className="header-left">
+          <div className="problem-selector-dropdown">
+            <Code2 size={18} className="icon-primary" />
+            <select
+              value={currentQuestion?.id || ''}
+              onChange={(e) => setSelectedQuestionId(e.target.value)}
+            >
+              {questions.map((q) => (
+                <option key={q.id} value={q.id}>
+                  {q.title} ({q.difficulty}) {solvedQuestions[q.id] ? '✓' : ''}
+                </option>
+              ))}
+            </select>
+          </div>
 
-        {solvedQuestions[currentQuestion.id] && (
-          <span style={{ fontSize: '0.85rem', color: 'var(--color-success)', display: 'flex', alignItems: 'center', gap: '0.25rem', fontWeight: 600 }}>
-            <CheckCircle size={16} fill="var(--color-success-glow)" /> Solved (+100 XP Gained)
+          <span className={`difficulty-tag diff-${currentQuestion?.difficulty?.toLowerCase() || 'medium'}`}>
+            {currentQuestion?.difficulty || 'Medium'}
           </span>
-        )}
-      </div>
 
-      <div className="workspace-container">
-        
-        {/* Left Problem Pane */}
-        <div className="workspace-panel">
-          <div className="panel-header">
-            <h3>{currentQuestion.title}</h3>
-            <span className={`badge badge-${currentQuestion.difficulty.toLowerCase()}`}>
-              {currentQuestion.difficulty}
+          {solvedQuestions[currentQuestion?.id] && (
+            <span className="solved-badge">
+              <CheckCircle2 size={14} /> Solved
             </span>
+          )}
+        </div>
+
+        <div className="header-center">
+          <div className="lang-selector-box">
+            <select value={language} onChange={(e) => setLanguage(e.target.value)}>
+              {SUPPORTED_LANGUAGES.map((lang) => (
+                <option key={lang.id} value={lang.id}>
+                  {lang.label}
+                </option>
+              ))}
+            </select>
           </div>
 
-          <div className="panel-body" style={{ overflowY: 'auto' }}>
-            <CodingQuestionTemplate question={currentQuestion} attemptCount={currentAttemptCount} defaultReferenceOpen />
+          <div className="editor-controls-group">
+            <button
+              type="button"
+              className="btn-icon"
+              title="Font Size"
+              onClick={() => setFontSize(prev => (prev >= 18 ? 12 : prev + 2))}
+            >
+              <span style={{ fontSize: '11px', fontWeight: 'bold' }}>{fontSize}px</span>
+            </button>
+
+            <button
+              type="button"
+              className={`btn-icon ${minimapEnabled ? 'active' : ''}`}
+              title="Toggle Minimap"
+              onClick={() => setMinimapEnabled(prev => !prev)}
+            >
+              <Sliders size={15} />
+            </button>
+
+            <button
+              type="button"
+              className="btn-icon"
+              title="Reset Code Template"
+              onClick={handleResetTemplate}
+            >
+              <RotateCcw size={15} />
+            </button>
           </div>
         </div>
 
-        {/* Right Coding Pane */}
-        <div className="workspace-panel">
-          <div className="panel-header" style={{ padding: '0.5rem 1rem' }}>
-            <div style={{ display: 'flex', gap: '0.5rem' }}>
-              <select 
-                className="form-select" 
-                style={{ width: '120px', padding: '0.35rem', fontSize: '0.85rem' }}
-                value={language}
-                onChange={(e) => setLanguage(e.target.value)}
-              >
-                {templateLanguages.map(lang => (
-                  <option key={lang} value={lang}>
-                    {lang === 'javascript' ? 'JavaScript' : lang === 'python' ? 'Python' : lang === 'cpp' ? 'C++' : lang === 'java' ? 'Java' : lang.toUpperCase()}
-                  </option>
-                ))}
-              </select>
-              
-              <button 
-                className="btn btn-secondary" 
-                style={{ padding: '0.35rem', borderRadius: '4px' }}
-                title="Reset Editor"
-                onClick={handleReset}
-              >
-                <RotateCcw size={14} />
-              </button>
-            </div>
-            
-            <div style={{ display: 'flex', gap: '0.5rem' }}>
-              <button 
-                className="btn btn-secondary" 
-                style={{ padding: '0.4rem 0.9rem', fontSize: '0.85rem' }}
-                disabled={running}
-                onClick={handleRun}
-              >
-                <Play size={14} /> Run
-              </button>
-              
-              <button 
-                className="btn btn-success" 
-                style={{ padding: '0.4rem 0.9rem', fontSize: '0.85rem' }}
-                disabled={running}
-                onClick={handleSubmit}
-              >
-                <Send size={14} /> Submit
-              </button>
-            </div>
-          </div>
+        <div className="header-right">
+          <button
+            type="button"
+            className={`btn btn-ai-toggle ${showAiDrawer ? 'active' : ''}`}
+            onClick={() => setShowAiDrawer(prev => !prev)}
+          >
+            <Sparkles size={15} /> AI Copilot
+          </button>
 
-          {/* Interactive Code Editor (With Line Numbers) */}
-          <div className="editor-textarea-wrapper">
-            <div className="editor-line-numbers">
-              {lineNumbers.map(n => <div key={n}>{n}</div>)}
-            </div>
-            <textarea
-              className="editor-textarea"
-              value={code}
-              onChange={(e) => handleCodeChange(e.target.value)}
-              spellCheck="false"
-              onKeyDown={(e) => {
-                if (e.key === 'Tab') {
-                  e.preventDefault();
-                  const start = e.target.selectionStart;
-                  const end = e.target.selectionEnd;
-                  const newCode = code.substring(0, start) + "    " + code.substring(end);
-                  handleCodeChange(newCode);
-                  // Reset cursor
-                  setTimeout(() => {
-                    e.target.selectionStart = e.target.selectionEnd = start + 4;
-                  }, 0);
-                }
-              }}
-            />
-          </div>
+          <button
+            type="button"
+            className="btn btn-secondary run-btn"
+            onClick={handleRunCode}
+            disabled={isExecuting}
+          >
+            <Play size={14} /> Run
+          </button>
 
-          {/* Console / Output logs */}
-          <div className="console-panel">
-            <div style={{ display: 'flex', borderBottom: '1px solid var(--border-color)', backgroundColor: 'var(--bg-surface-card)' }}>
-              <button 
-                className={`btn`} 
-                style={{ padding: '0.5rem 1rem', borderRadius: 0, fontSize: '0.8rem', backgroundColor: consoleTab === 'output' ? '#0b0f19' : 'transparent', borderBottom: consoleTab === 'output' ? '2px solid var(--color-primary)' : 'none', color: consoleTab === 'output' ? 'var(--text-primary)' : 'var(--text-muted)' }}
-                onClick={() => setConsoleTab('output')}
+          <button
+            type="button"
+            className="btn btn-success submit-btn"
+            onClick={handleSubmitSolution}
+            disabled={isExecuting}
+          >
+            <Send size={14} /> Submit
+          </button>
+
+          <button
+            type="button"
+            className="btn-icon"
+            onClick={toggleFullscreen}
+            title="Toggle Fullscreen"
+          >
+            {isFullscreen ? <Minimize2 size={16} /> : <Maximize2 size={16} />}
+          </button>
+        </div>
+      </header>
+
+      {/* Resizable 3-Panel OJ Container */}
+      <OJPanelResizer
+        isBottomCollapsed={isBottomCollapsed}
+        onToggleBottomCollapse={() => setIsBottomCollapsed(prev => !prev)}
+        leftPanel={(
+          <div className="oj-problem-spec-panel glass-card">
+            <div className="problem-tab-headers">
+              <button
+                type="button"
+                className={`tab-btn ${problemTab === 'description' ? 'active' : ''}`}
+                onClick={() => setProblemTab('description')}
               >
-                <Terminal size={14} style={{ marginRight: '0.35rem' }} /> Output
+                <FileText size={14} /> Description
               </button>
-              <button 
-                className={`btn`} 
-                style={{ padding: '0.5rem 1rem', borderRadius: 0, fontSize: '0.8rem', backgroundColor: consoleTab === 'custom' ? '#0b0f19' : 'transparent', borderBottom: consoleTab === 'custom' ? '2px solid var(--color-primary)' : 'none', color: consoleTab === 'custom' ? 'var(--text-primary)' : 'var(--text-muted)' }}
-                onClick={() => setConsoleTab('custom')}
+              <button
+                type="button"
+                className={`tab-btn ${problemTab === 'solution' ? 'active' : ''}`}
+                onClick={() => setProblemTab('solution')}
               >
-                Custom Test Cases
+                <BookOpen size={14} /> Official Solution
               </button>
-              <button 
-                className={`btn`} 
-                style={{ padding: '0.5rem 1rem', borderRadius: 0, fontSize: '0.8rem', backgroundColor: consoleTab === 'submissions' ? '#0b0f19' : 'transparent', borderBottom: consoleTab === 'submissions' ? '2px solid var(--color-primary)' : 'none', color: consoleTab === 'submissions' ? 'var(--text-primary)' : 'var(--text-muted)' }}
-                onClick={() => setConsoleTab('submissions')}
+              <button
+                type="button"
+                className={`tab-btn ${problemTab === 'hints' ? 'active' : ''}`}
+                onClick={() => setProblemTab('hints')}
               >
-                Submissions
+                <Lightbulb size={14} /> Hints
               </button>
             </div>
 
-            <div className="console-output">
-              {consoleTab === 'output' && (
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                  {consoleLogs.map((log, idx) => (
-                    <div 
-                      key={idx} 
-                      className={log.type === 'success' ? 'console-success' : log.type === 'error' ? 'console-error' : 'console-meta'}
-                      style={{ whiteSpace: 'pre-wrap' }}
-                    >
-                      {log.text}
-                    </div>
-                  ))}
-                  {running && <div className="console-meta pulse">Executing code...</div>}
-                </div>
-              )}
+            <div className="problem-tab-content">
+              {problemTab === 'description' && (
+                <div className="problem-description-body">
+                  <h2>{currentQuestion?.title}</h2>
 
-              {consoleTab === 'custom' && (
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', height: '100%' }}>
-                  <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>Input values to evaluate standard Javascript function:</span>
-                  <textarea 
-                    className="form-textarea" 
-                    style={{ fontFamily: 'var(--font-mono)', fontSize: '0.85rem', flexGrow: 1, backgroundColor: 'rgba(0,0,0,0.15)', height: '80px', color: 'var(--text-secondary)' }}
-                    value={customInput}
-                    onChange={(e) => setCustomInput(e.target.value)}
-                  />
-                  <div style={{ textAlign: 'right' }}>
-                    <button className="btn btn-secondary" style={{ padding: '0.35rem 0.75rem', fontSize: '0.8rem' }} onClick={handleRun}>Run Custom Test</button>
+                  <div className="company-tags-row">
+                    {(currentQuestion?.companies || ['Google', 'Amazon', 'Microsoft']).map(comp => (
+                      <span key={comp} className="company-pill">{comp}</span>
+                    ))}
                   </div>
-                </div>
-              )}
 
-              {consoleTab === 'submissions' && (
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                  {submissions.filter(s => s.questionId === currentQuestion.id).length > 0 ? (
-                    submissions.filter(s => s.questionId === currentQuestion.id).map((sub, idx) => (
-                      <div key={idx} style={{ display: 'flex', justifyContent: 'space-between', padding: '0.5rem', backgroundColor: 'rgba(255,255,255,0.02)', border: '1px solid var(--border-color)', borderRadius: '4px', fontSize: '0.8rem' }}>
-                        <div>
-                          <span style={{ color: sub.status === 'Accepted' ? 'var(--color-success)' : 'var(--color-danger)', fontWeight: 'bold', marginRight: '0.5rem' }}>
-                            {sub.status}
-                          </span>
-                          <span style={{ color: 'var(--text-secondary)' }}>({sub.language})</span>
+                  <div className="spec-section">
+                    <p className="problem-text">{currentQuestion?.description}</p>
+                  </div>
+
+                  {currentQuestion?.examples && (
+                    <div className="spec-section">
+                      <h3>Examples</h3>
+                      {currentQuestion.examples.map((ex, idx) => (
+                        <div key={idx} className="example-box glass-card">
+                          <strong>Example {idx + 1}:</strong>
+                          <div><label>Input:</label> <code>{ex.input}</code></div>
+                          <div><label>Output:</label> <code>{ex.output}</code></div>
+                          {ex.explanation && <div><label>Explanation:</label> <span>{ex.explanation}</span></div>}
                         </div>
-                        <div style={{ color: 'var(--text-muted)' }}>
-                          Time: {sub.runtime} | {sub.timestamp}
-                        </div>
-                      </div>
-                    ))
-                  ) : (
-                    <div style={{ color: 'var(--text-muted)', fontStyle: 'italic', fontSize: '0.85rem' }}>
-                      No submissions recorded for this problem.
+                      ))}
+                    </div>
+                  )}
+
+                  {currentQuestion?.constraints && (
+                    <div className="spec-section">
+                      <h3>Constraints</h3>
+                      <ul className="constraints-list">
+                        {(Array.isArray(currentQuestion.constraints) ? currentQuestion.constraints : [currentQuestion.constraints]).map((c, i) => (
+                          <li key={i}><code>{c}</code></li>
+                        ))}
+                      </ul>
                     </div>
                   )}
                 </div>
               )}
+
+              {problemTab === 'solution' && (
+                <div className="problem-solution-body">
+                  <h3>Optimal Approach Analysis</h3>
+                  <p>{currentQuestion?.ownExplanation || currentQuestion?.explanation || 'Use a Hash Map to achieve O(N) time complexity.'}</p>
+                </div>
+              )}
+
+              {problemTab === 'hints' && (
+                <div className="problem-hints-body">
+                  <h3>Hints</h3>
+                  {(currentQuestion?.hints || ['Try storing complements in a Hash Map.']).map((h, i) => (
+                    <div key={i} className="hint-card glass-card">
+                      <strong>Hint {i + 1}:</strong> <p>{h}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
+        )}
+        topRightPanel={(
+          <OJMonacoEditor
+            code={code}
+            onChange={handleCodeChange}
+            language={language}
+            theme={theme}
+            fontSize={fontSize}
+            minimapEnabled={minimapEnabled}
+            wordWrap={wordWrap}
+            errorLine={executionResult?.firstErrorLine}
+            errorText={executionResult?.errorText}
+            onRun={handleRunCode}
+            onSubmit={handleSubmitSolution}
+          />
+        )}
+        bottomRightPanel={(
+          <OJConsolePanel
+            activeTab={consoleTab}
+            setActiveTab={setConsoleTab}
+            customInput={customInput}
+            setCustomInput={setCustomInput}
+            executionResult={executionResult}
+            isExecuting={isExecuting}
+            executionStage={executionStage}
+            question={currentQuestion}
+            code={code}
+            language={language}
+            submissions={submissions.filter(s => s.questionId === currentQuestion?.id)}
+            onLoadSubmission={(sub) => {
+              if (sub.code) setCode(sub.code);
+            }}
+            onRun={handleRunCode}
+            onSubmit={handleSubmitSolution}
+          />
+        )}
+      />
 
-        </div>
-
-      </div>
+      {/* Floating AI Assistant Sidecar Drawer */}
+      {showAiDrawer && (
+        <OJAIAssistant
+          question={currentQuestion}
+          code={code}
+          language={language}
+          executionResult={executionResult}
+          onClose={() => setShowAiDrawer(false)}
+        />
+      )}
     </div>
   );
 }
